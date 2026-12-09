@@ -516,7 +516,7 @@ class ModelPersistenceTest(BaseTest):
         import os
 
         from docx import Document
-        from docxtpl import DocxTemplate
+        from docform import DocxTemplate
 
         submission_rec = create_sub("ELU_I_6")
         study_rec = SubmissionStudyFactory(submission_id=submission_rec.id)
@@ -609,7 +609,7 @@ class ModelPersistenceTest(BaseTest):
         import os
 
         from docx import Document
-        from docxtpl import DocxTemplate
+        from docform import DocxTemplate
 
         doc = DocxTemplate(
             os.path.join(
